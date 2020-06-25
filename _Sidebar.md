@@ -1,0 +1,19 @@
+- [Welcome page](https://github.com/MathparLearningTeam/Documentation/wiki/General-information)
+- General information
+  - [Project purpose]()
+  - [Targeted audience]()
+  - [Credits]()
+- Technical details
+  - Backend
+    - [Account service](https://github.com/MathparLearningTeam/Documentation/wiki/Account-service)
+    - [Gateway service](https://github.com/MathparLearningTeam/Documentation/wiki/Gateway-service)
+    - [School service](https://github.com/MathparLearningTeam/Documentation/wiki/School-service)
+    - [Tasks service](https://github.com/MathparLearningTeam/Documentation/wiki/Tasks-service)
+    - [Plans service](https://github.com/MathparLearningTeam/Documentation/wiki/Plans-service)
+    - [Secrets manager](https://github.com/MathparLearningTeam/Documentation/wiki/Secrets-Manager)
+  - Frontend
+    - [Client](https://github.com/MathparLearningTeam/Documentation/wiki/Client)
+  - QA
+    - [Unit tests](https://github.com/MathparLearningTeam/Documentation/wiki/Unit-tests)
+    - [Test framework](https://github.com/MathparLearningTeam/Documentation/wiki/Test-framework)
+  - [Development standarts](https://github.com/MathparLearningTeam/Documentation/wiki/Development-standarts)
