@@ -1,4 +1,3 @@
-# Mathpar Learning
 ## Introduction
 Mathpar Learning is a part of Mathpar system which represents the **distance education** and **monitoring** component.
 
