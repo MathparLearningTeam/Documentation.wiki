@@ -1,8 +1,8 @@
 - [Welcome page](https://github.com/MathparLearningTeam/Documentation/wiki/General-information)
 - General information
-  - [Project purpose]()
-  - [Targeted audience]()
-  - [Credits]()
+  - [Project purpose](https://github.com/MathparLearningTeam/Documentation/wiki/Project-purpose)
+  - [Targeted audience](https://github.com/MathparLearningTeam/Documentation/wiki/Targeted-audience)
+  - [Credits](https://github.com/MathparLearningTeam/Documentation/wiki/Credits)
 - Technical details
   - Backend
     - [Account service](https://github.com/MathparLearningTeam/Documentation/wiki/Account-service)
