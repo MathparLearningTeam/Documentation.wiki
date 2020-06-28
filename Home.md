@@ -1,7 +1,7 @@
 ## Introduction
-Mathpar Learning is a part of Mathpar system which represents the **distance education** and **monitoring** component.
+Mathpar Learning is a part of Mathpar system which represents the **distance education** and **monitoring** component. To learn more about the system, please use the `General information` tab on the right
 
-## General information
+## General technical information
 Mathpar Learning was designed with cloud technologies in mind which resulted in adopting microservices architecture in backend, CI/CD approach and B/G deployment.
 
 ***
