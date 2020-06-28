@@ -7,3 +7,6 @@ Lecture is a text written in Mathpar (modified LaTeX) language to provide inform
 Practice consists of problem written in Mathpar language (same as lectures) but also requires a solution from user to be considered completed. Solution must be written in Mathpar language as well using interactive environment provided by "Mathpar Learning". Practices have no time constraint or attempts limitation. Student can also choose to "Give up" to see the answer provided by task's author.
 ### Exam
 Exams are much like practice but don't have the "Give up" option and are limited in time. Student has only single attempt to submit answer. These type of tasks are used to test the student's knowledge.
+
+### Profiles
+Profile is a user's record in the service's database linked to an account. This entity contains all the information regarding the user's role in the school/institution. Single account can have multiple school profiles (in different schools, single profile per school).
