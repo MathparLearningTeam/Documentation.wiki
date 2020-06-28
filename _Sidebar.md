@@ -3,6 +3,7 @@
   - [Project purpose](https://github.com/MathparLearningTeam/Documentation/wiki/Project-purpose)
   - [Targeted audience](https://github.com/MathparLearningTeam/Documentation/wiki/Targeted-audience)
   - [Credits](https://github.com/MathparLearningTeam/Documentation/wiki/Credits)
+  - [Glossary](https://github.com/MathparLearningTeam/Documentation/wiki/Glossary)
 - Technical details
   - Backend
     - [Account service](https://github.com/MathparLearningTeam/Documentation/wiki/Account-service)
