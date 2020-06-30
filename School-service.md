@@ -8,6 +8,7 @@ There are 5 main entities in the service:
 - SchoolGroup. This entity stores all the students in logical group. Groups can be assigned to learning plans. Single student can be assigned to multiple groups.
 - StudentDiary. This entity stores all the students progresses in studying. It stores the profile id, task id and plan id as PK and a result string which represents validity of user's responses to all the assignments in the task.
 - UserProfile. This entity represents the account's record in the school database. It stores the account's role in the school (referenced using FK). It can also store additional account-related details in scope of school service.
+
 In order to manage all entities we are using JPA (spring-data implementation). DDL are defined explicitly and manageable via sql scripts stored in "resources/ddl/*.sql". If any alteration to DB is required, the new script with the current timestamp should be created to store all the SQL code to make the change. The "dummy_schema.sql" exists to provide some examples of complex SQL queries as well as to be a placeholder if there will be no SQL scripts for some reason (without a single DDL script spring boot will start throwing errors on the startup).
 
 ## Services
