@@ -1,4 +1,4 @@
-"Mathpar Learning" is a project which aims to provide schools or other studying institutions with reliable tools for improving student's  learning experience. Especially distance learning experience. It uses Mathpar as cloud computations provider to expand . 
+"Mathpar Learning" is a project which aims to provide schools or other studying institutions with reliable tools for improving student's  learning experience. Especially distance learning experience. It uses Mathpar as cloud computations provider to support complex tasks with open answer.
 
 ### Main features of the project include:
 - Different types of tasks to solve (including tasks open-type tasks where you need to write down step-by-step solution)
