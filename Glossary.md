@@ -10,3 +10,6 @@ Exams are much like practice but don't have the "Give up" option and are limited
 
 ### Profiles
 Profile is a user's record in the service's database linked to an account. This entity contains all the information regarding the user's role in the school/institution. Single account can have multiple school profiles (in different schools, single profile per school).
+
+### Result string
+Result string is a list of characters which represents the student's progress in studying the plan. It has a format of N character string, where N is a number of tasks within a practice or exam.
