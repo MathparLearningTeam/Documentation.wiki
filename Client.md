@@ -6,7 +6,7 @@ Every backend service should have its own request methods containing file in api
 
 **AccountMixin** contains all methods that communicate with **AccountService** on the backend. Is uses request methods declared in accountAPI.ts file. All components and views that work with AccountService should include AccountMixin to its _mixins_ array, so that it can call account methods.
 
-** SchoolMixin** contains all methods that communicate with **SchoolService** on the backend. Is uses request methods declared in schoolAPI.ts file. All components and views that work with SchoolService should include SchoolMixin to its _mixins_ array, so that it can call account methods.
+**SchoolMixin** contains all methods that communicate with **SchoolService** on the backend. Is uses request methods declared in schoolAPI.ts file. All components and views that work with SchoolService should include SchoolMixin to its _mixins_ array, so that it can call account methods.
 
 ### Assets
 
