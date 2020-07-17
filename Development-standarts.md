@@ -1,4 +1,4 @@
-**Deveopmnet workflow:**
+## Deveopmnet workflow
 
 Tasks list is defined in Trello. When starting work on a task, it should be moved to "In development" category.
 
@@ -9,3 +9,11 @@ When the development is finished move the task card to QA. Due to CI/CD process 
 When the feature is tested, the card should be moved to Done section.
 
 When required, it is possible to cut the application codebase to deploy all the changes to upper environments. During the cut all the changes from integration are merged to master, new tag is created, images are baked and version of an application is incremented. After the process is completed, master branch is merged into integration to update application version incremented during the cut.
+
+## Recommended IDE/tools
+Recommended IDE for Java backend and test framework is IntelliJ idea. For client development it's recommended to use either WebStorm from JetBrains or IntelliJ idea.
+
+## Keep commits clean
+It's mandatory to keep commits clean from unnecessary/temporary/large files as they will make development only harder. Such files could be: DS_Store files from Mac filesystem, development notes/urls in temporary file, compilation results etc. 
+
+Also it's **strictly forbidden** to commit any credentials, passwords or other secret texts to the VCS.
