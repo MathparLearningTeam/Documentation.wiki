@@ -11,7 +11,7 @@ When the feature is tested, the card should be moved to Done section.
 When required, it is possible to cut the application codebase to deploy all the changes to upper environments. During the cut all the changes from integration are merged to master, new tag is created, images are baked and version of an application is incremented. After the process is completed, master branch is merged into integration to update application version incremented during the cut.
 
 ## Recommended IDE/tools
-Recommended IDE for Java backend and test framework is IntelliJ idea. For client development it's recommended to use either WebStorm from JetBrains or IntelliJ idea.
+Recommended IDE for Java backend and test framework is [IntelliJ idea](https://www.jetbrains.com/idea/). For client development it's recommended to use either [WebStorm](https://www.jetbrains.com/webstorm/) from JetBrains or IntelliJ idea.
 
 ## Keep commits clean
 It's mandatory to keep commits clean from unnecessary/temporary/large files as they will make development only harder. Such files could be: DS_Store files from Mac filesystem, development notes/urls in temporary file, compilation results etc. 
