@@ -1,4 +1,5 @@
-Deveopmnet workflow:
+**Deveopmnet workflow:**
+
 Tasks list is defined in Trello. When starting work on a task, it should be moved to "In development" category.
 
 Before starting the implementation, pull all the changes from remote integration branch. After that create the new branch related to the task based on the integration branch. When finished the work for the day, push all finished commits (chunks of task) to your feature branch and create the pull request in integration even if feature is not completed. Be aware that PR MUST NOT break the application (neither tests nor existing features).
